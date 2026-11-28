@@ -258,7 +258,7 @@
 
         .project-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
             gap: 25px;
         }
 
@@ -405,7 +405,7 @@
 
         .contact-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
             gap: 20px;
             max-width: 900px;
             margin: auto;
@@ -1040,12 +1040,11 @@
     <section class="contact" id="contact">
 
         <h2 class="section-title">
-            Contact <span>Me</span>
+            Let's <span>Talk</span>
         </h2>
 
         <p class="contact-intro">
-            Have a project, question, or just want to say hello?
-            Feel free to get in touch.
+            Have a project or question? I'd love to hear from you. Reach out by email, phone, or WhatsApp.
         </p>
 
 
@@ -1057,7 +1056,7 @@
 
                 <img src="images/email-13728.png" alt="Email">
 
-                <h3>Email</h3>
+                <h3>Let's Talk</h3>
 
                 <p>
                     davidohaka2009@gmail.com
@@ -1065,9 +1064,17 @@
 
             </a>
 
+            <div class="contact-card">
 
-            <a
-                href="tel:+2349134779878"
+                <div aria-hidden="true" style="font-size: 32px; margin-bottom: 10px;">📍</div>
+
+                <h3>Location</h3>
+
+                <p>Nigeria</p>
+
+            </div>
+
+            <a href="tel:+2349134779878"
                 class="contact-card">
 
                 <img src="images/phone-icon-951.png" alt="Phone">
@@ -1120,4 +1127,5 @@
 
 </body>
 </html>
+
 
